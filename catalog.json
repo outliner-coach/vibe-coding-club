@@ -691,5 +691,13 @@
     "canonicalUrl": "https://autokliq.com/ko",
     "description": "콘텐츠 제작을 돕는 AI 서비스.",
     "linkCheckedAt": "2026-11-12"
+  },
+  {
+    "id": "club-0b0081713064",
+    "title": "말해가계부",
+    "kind": "service",
+    "canonicalUrl": "https://malhaebook.com/",
+    "description": "카카오톡 한 줄로 기록하고 단톡방에서 함께 쓰는 가계부.",
+    "linkCheckedAt": "2026-12-02"
   }
 ]
